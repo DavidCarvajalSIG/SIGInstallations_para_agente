@@ -70,4 +70,4 @@ El catálogo de dispositivos se encuentra en `src/catalog.ts`. Aquí se pueden d
 - **Parámetros Técnicos**: Resolución, rango IR, ángulos de visión, y alcances máximos.
 
 ---
-*Desarrollado para la planificación profesional de infraestructura de seguridad.*
+*Desarrollado para la planificación profesional de infraestructura de seguridad.***
